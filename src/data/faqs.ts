@@ -32,7 +32,7 @@ export const faqs: Faq[] = [
   {
     question: "How much do the classes cost?",
     answer:
-      "Classes are £25, $30 or Rs 8,319 per month, with 30-minute lessons and a 3-day free trial to begin. Students in any other country can message us on WhatsApp and we'll share pricing in your local currency.",
+      "Classes are £30 or $40 per month, with 30-minute lessons and a 3-day free trial to begin. Students in any other country can message us on WhatsApp and we'll share pricing in your local currency.",
   },
   {
     question: "Are the classes suitable for adults too?",

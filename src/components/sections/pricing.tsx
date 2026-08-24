@@ -27,12 +27,12 @@ export function PricingSection() {
           description="One straightforward monthly plan for students worldwide — choose your currency below, or ask us for pricing in your local currency. 30-minute classes, no hidden costs, and a 3-day free trial before you commit."
         />
 
-        <div className="-mx-5 mt-14 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4">
+        <div className="-mx-5 mt-14 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 md:mx-0 md:grid md:grid-cols-3 md:overflow-visible md:px-0 md:pb-0">
           {pricing.map((plan, index) => (
             <Reveal
               key={plan.code}
               delay={index * 100}
-              className="h-full w-[82%] shrink-0 snap-center sm:w-auto"
+              className="h-full w-[82%] shrink-0 snap-center md:w-auto"
             >
               <article className="flex h-full flex-col border border-ink-300 bg-white shadow-[0_2px_10px_rgba(25,15,0,0.07)] transition-all duration-200 hover:border-brand-400 hover:shadow-[0_14px_32px_rgba(25,15,0,0.14)]">
                 <div className="flex items-center justify-between gap-3 border-b border-ink-300 bg-charcoal px-5 py-4 sm:px-6 sm:py-5">

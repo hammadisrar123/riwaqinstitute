@@ -7,7 +7,7 @@ import { Reveal } from "@/components/ui/reveal";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 
-const qualifications = ["Hafiz-e-Quran", "Alim", "Tajweed Qualified"];
+const qualifications = ["Hafiz-e-Quran", "Tajweed Qualified"];
 
 const languages = ["Urdu", "English", "Arabic"];
 
@@ -19,7 +19,7 @@ export function TeacherSection() {
           <div className="border border-ink-300 bg-white p-2 shadow-[0_16px_40px_rgba(25,15,0,0.1)]">
             <div className="relative aspect-[3/4] bg-ink-100">
               <Image
-                src="/images/teachers/hafiz-hammad.jpg"
+                src="/images/teachers/hafiz-hammad.jpeg"
                 alt="Hafiz Hammad — senior Quran, Tajweed and Islamic Studies instructor"
                 fill
                 sizes="(min-width: 1024px) 36vw, 90vw"
@@ -54,7 +54,7 @@ export function TeacherSection() {
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-500 sm:text-lg">
               Hafiz Hammad teaches children and adults to read, recite and understand
               the Quran through calm, personalised online lessons. As a Hafiz-e-Quran
-              and Alim with over five years of experience, he guides students through
+              with over five years of experience, he guides students through
               Noorani Qaida, Quran Reading, Tajweed, Hifz, Tafseer, Namaz &amp; Duas
               and Islamic Studies.
             </p>

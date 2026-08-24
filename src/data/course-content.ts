@@ -78,7 +78,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "2–3 Months",
       courseFor: "Beginners",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -120,7 +120,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "3–6 Months",
       courseFor: "Beginners",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -157,7 +157,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "6–12 Months",
       courseFor: "Intermediate",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -194,7 +194,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "12–24 Months",
       courseFor: "All Levels",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -231,7 +231,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "2–3 Months",
       courseFor: "All Levels",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -268,7 +268,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "3–6 Months",
       courseFor: "All Levels",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
   {
@@ -305,7 +305,7 @@ export const courseContents: CourseContent[] = [
       studyMode: "eLearning",
       duration: "6–12 Months",
       courseFor: "Intermediate",
-      startingFee: "£25 / $30",
+      startingFee: "£30 / $40",
     },
   },
 ];
